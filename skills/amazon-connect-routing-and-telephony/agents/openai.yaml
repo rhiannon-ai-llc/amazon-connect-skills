@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Routing and Telephony"
+  short_description: "Engineer queues, callbacks, transfers, and telephony"
+  default_prompt: "Use $amazon-connect-routing-and-telephony to model and validate this Connect routing or telephony change."

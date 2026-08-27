@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Security and IAM"
+  short_description: "Design and audit least-privilege Connect security"
+  default_prompt: "Use $amazon-connect-security-and-iam to design or review the end-to-end authorization and data-protection model for this Amazon Connect workload."

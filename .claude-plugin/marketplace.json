@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "amazon-connect-complete",
+  "description": "Marketplace for Amazon Connect Complete - a self-contained, source-backed Amazon Connect engineering field guide packaged as a Claude Code plugin.",
+  "owner": {
+    "name": "John Davis",
+    "email": "john@johndavis.dev"
+  },
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "amazon-connect-complete",
+      "source": "./",
+      "displayName": "Amazon Connect Complete",
+      "description": "Design, automate, extend, test, secure, and troubleshoot Amazon Connect using an exhaustive local documentation corpus (137 Developer Guide + 1,150 Administrator Guide pages) and implementation patterns from eleven official browser, workspace, chat, task, media, profiles, streaming, and AI-agent repositories.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Amazon Connect Complete contributors"
+      },
+      "category": "development",
+      "keywords": [
+        "amazon-connect",
+        "contact-center",
+        "aws",
+        "ccp",
+        "streams",
+        "chatjs",
+        "customer-profiles",
+        "contact-flows",
+        "telephony"
+      ]
+    }
+  ]
+}

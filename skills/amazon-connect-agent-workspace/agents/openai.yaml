@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Agent Workspace"
+  short_description: "Configure workspaces, data tables, and 3P apps"
+  default_prompt: "Use $amazon-connect-agent-workspace to design this workspace or third-party app rollout with every permission layer explicit."

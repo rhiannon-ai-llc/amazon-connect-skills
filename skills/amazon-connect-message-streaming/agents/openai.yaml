@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Message Streaming"
+  short_description: "Build secure external chat message bridges"
+  default_prompt: "Use $amazon-connect-message-streaming to modernize a bidirectional SNS chat bridge with safe tokens and idempotent delivery."

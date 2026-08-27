@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect AI Agents Lab"
+  short_description: "Trace test and evaluate Connect AI agents"
+  default_prompt: "Use $amazon-connect-ai-agent-lab to build a bounded, reproducible Connect AI-agent trace and evaluation run."

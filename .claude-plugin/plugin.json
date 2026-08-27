@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "amazon-connect-complete",
+  "version": "1.0.0",
+  "description": "A source-backed Amazon Connect engineering field guide with complete Developer and Administrator Guide snapshots, 35 focused skills, and runnable implementation patterns from the official SDK repositories.",
+  "author": {
+    "name": "Amazon Connect Complete contributors"
+  },
+  "keywords": [
+    "amazon-connect",
+    "contact-center",
+    "aws",
+    "ccp",
+    "streams",
+    "chatjs",
+    "customer-profiles",
+    "contact-flows",
+    "telephony"
+  ],
+  "skills": "./skills/"
+}

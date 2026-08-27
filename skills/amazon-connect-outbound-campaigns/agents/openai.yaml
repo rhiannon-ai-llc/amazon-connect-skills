@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Outbound Campaigns"
+  short_description: "Build compliant multichannel campaigns and journeys"
+  default_prompt: "Use $amazon-connect-outbound-campaigns to design a compliant, versioned, observable Amazon Connect campaign with safe retries and operations."

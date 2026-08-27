@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Chat Interface"
+  short_description: "Build secure accessible Connect chat widgets"
+  default_prompt: "Use $amazon-connect-chat-interface to design a secure, accessible customer chat widget with a trusted StartChat backend."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Voice ID Retirement"
+  short_description: "Audit, migrate, and delete legacy Voice ID safely"
+  default_prompt: "Use $amazon-connect-voice-id to produce a safe post-end-of-support Amazon Connect Voice ID inventory, migration, and verified deletion plan."

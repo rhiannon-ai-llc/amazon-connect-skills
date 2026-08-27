@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Testing Language"
+  short_description: "Build Amazon Connect flow simulation tests"
+  default_prompt: "Use $amazon-connect-testing-language to create a deterministic Amazon Connect flow simulation with assertions and mocked dependencies."

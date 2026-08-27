@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Conversational Analytics"
+  short_description: "Build and operate Connect conversation analytics"
+  default_prompt: "Use $amazon-connect-conversational-analytics to design or troubleshoot a channel-specific analytics pipeline with exact schemas, privacy controls, failure handling, and live verification."

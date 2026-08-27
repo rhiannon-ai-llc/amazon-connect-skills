@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Global Resiliency"
+  short_description: "Replicate and fail over Connect across Regions"
+  default_prompt: "Use $amazon-connect-global-resiliency to design or validate this Amazon Connect regional failover workflow."

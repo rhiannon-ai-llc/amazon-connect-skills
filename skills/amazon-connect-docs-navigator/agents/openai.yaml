@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Docs Navigator"
+  short_description: "Route broad Connect work through complete sources"
+  default_prompt: "Use $amazon-connect-docs-navigator to map this Amazon Connect request to the right sources and implementation skills."

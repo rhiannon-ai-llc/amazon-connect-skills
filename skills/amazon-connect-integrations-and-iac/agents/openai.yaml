@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Integrations and IaC"
+  short_description: "Deploy reliable Connect integrations as code"
+  default_prompt: "Use $amazon-connect-integrations-and-iac to design a convergent, least-privilege Amazon Connect integration stack with live validation."

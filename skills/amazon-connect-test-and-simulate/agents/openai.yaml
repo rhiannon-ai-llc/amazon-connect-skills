@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Test and Simulate"
+  short_description: "Author isolated service-side flow simulations"
+  default_prompt: "Use $amazon-connect-test-and-simulate to turn this Connect flow behavior into a safe, deterministic simulation."

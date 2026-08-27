@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Metrics and Events"
+  short_description: "Build reliable Connect observability and analytics"
+  default_prompt: "Use $amazon-connect-metrics-and-events to select the right Connect data source and define a verifiable metric or event pipeline."

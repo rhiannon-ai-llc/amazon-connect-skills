@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Workforce Management"
+  short_description: "Forecast demand, plan capacity, and schedule agents"
+  default_prompt: "Use $amazon-connect-workforce-management to design or troubleshoot an auditable Amazon Connect forecasting, capacity, scheduling, and adherence workflow."

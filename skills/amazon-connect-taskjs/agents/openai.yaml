@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect TaskJS"
+  short_description: "Build agent Task workflows on Connect Streams"
+  default_prompt: "Use $amazon-connect-taskjs to implement a version-safe TaskJS adapter for templated and routed agent tasks."

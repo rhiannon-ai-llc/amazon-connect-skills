@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Step By Step Guides"
+  short_description: "Build flow-driven agent guides and views"
+  default_prompt: "Use $amazon-connect-step-by-step-guides to design this agent guide with explicit view contracts, flow branches, and privacy controls."

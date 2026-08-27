@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Rules Language"
+  short_description: "Author Amazon Connect rule condition JSON"
+  default_prompt: "Use $amazon-connect-rules-language to build and validate a trigger-specific Amazon Connect RuleFunction JSON document."

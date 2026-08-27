@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect ChatJS"
+  short_description: "Build reliable Connect Participant chat sessions"
+  default_prompt: "Use $amazon-connect-chatjs to implement a secure customer chat session with transcript, events, attachments, and teardown."

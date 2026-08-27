@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Email Sms Messaging"
+  short_description: "Provision compliant email and SMS channels"
+  default_prompt: "Use $amazon-connect-email-sms-messaging to design this Connect email or SMS workflow with routing, compliance, and operations covered."

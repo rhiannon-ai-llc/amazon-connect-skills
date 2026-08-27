@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect AI Agents"
+  short_description: "Build, test, and observe Connect AI agents"
+  default_prompt: "Use $amazon-connect-ai-agents to design a versioned, testable, and secure Amazon Connect AI-agent implementation for this use case."

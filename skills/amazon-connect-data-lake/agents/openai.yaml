@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Data Lake"
+  short_description: "Share, query, govern, and retain Connect datasets"
+  default_prompt: "Use $amazon-connect-data-lake to design this Connect analytics share, Athena query, or retention workflow."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Customer Profiles"
+  short_description: "Integrate and automate Connect Customer Profiles"
+  default_prompt: "Use $amazon-connect-customer-profiles to design a unified-profile integration with explicit keys, idempotency, KMS/IAM boundaries, observability, and live verification."

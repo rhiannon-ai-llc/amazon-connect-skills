@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+    <html xmlns="http://www.w3.org/1999/xhtml" lang="en-US"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>Mapping Shopify objects to the standard order in Connect Customer Customer Profiles - Amazon Connect Customer</title><meta name="viewport" content="width=device-width,initial-scale=1" /><meta name="assets_root" content="/assets" /><meta name="target_state" content="mapping-shopify-objects-standard-order.html" /><meta name="default_state" content="mapping-shopify-objects-standard-order.html" /><link rel="icon" type="image/ico" href="/assets/images/favicon.ico" /><link rel="shortcut icon" type="image/ico" href="/assets/images/favicon.ico" /><link rel="canonical" href="https://docs.aws.amazon.com/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" /><meta name="description" content="This topic lists which fields in Shopify objects map to fields in the standard order object in Customer Profiles." /><meta name="deployment_region" content="IAD" /><meta name="product" content="Amazon Connect Customer" /><meta name="guide" content="Administrator Guide" /><meta name="abstract" content="Connect Customer is a contact center as a service solution that offers easy, self-service configuration and enables dynamic, personal, and natural customer engagement at any scale." /><meta name="guide-locale" content="en_us" /><meta name="tocs" content="toc-contents.json" /><link rel="canonical" href="https://docs.aws.amazon.com/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" /><link rel="alternate" href="https://docs.aws.amazon.com/id_id/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="id-id" /><link rel="alternate" href="https://docs.aws.amazon.com/id_id/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="id" /><link rel="alternate" href="https://docs.aws.amazon.com/de_de/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="de-de" /><link rel="alternate" href="https://docs.aws.amazon.com/de_de/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="de" /><link rel="alternate" href="https://docs.aws.amazon.com/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="en-us" /><link rel="alternate" href="https://docs.aws.amazon.com/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="en" /><link rel="alternate" href="https://docs.aws.amazon.com/es_es/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="es-es" /><link rel="alternate" href="https://docs.aws.amazon.com/es_es/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="es" /><link rel="alternate" href="https://docs.aws.amazon.com/fr_fr/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="fr-fr" /><link rel="alternate" href="https://docs.aws.amazon.com/fr_fr/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="fr" /><link rel="alternate" href="https://docs.aws.amazon.com/it_it/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="it-it" /><link rel="alternate" href="https://docs.aws.amazon.com/it_it/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="it" /><link rel="alternate" href="https://docs.aws.amazon.com/ja_jp/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="ja-jp" /><link rel="alternate" href="https://docs.aws.amazon.com/ja_jp/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="ja" /><link rel="alternate" href="https://docs.aws.amazon.com/ko_kr/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="ko-kr" /><link rel="alternate" href="https://docs.aws.amazon.com/ko_kr/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="ko" /><link rel="alternate" href="https://docs.aws.amazon.com/pt_br/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="pt-br" /><link rel="alternate" href="https://docs.aws.amazon.com/pt_br/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="pt" /><link rel="alternate" href="https://docs.aws.amazon.com/zh_cn/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="zh-cn" /><link rel="alternate" href="https://docs.aws.amazon.com/zh_tw/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="zh-tw" /><link rel="alternate" href="https://docs.aws.amazon.com/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" hreflang="x-default" /><meta name="feedback-item" content="Amazon Connect" /><meta name="this_doc_product" content="Amazon Connect Customer" /><meta name="this_doc_guide" content="Administrator Guide" /><head xmlns="http://www.w3.org/1999/xhtml"> <script defer="" src="/assets/r/awsdocs-doc-page.2.0.0.js"></script><link href="/assets/r/awsdocs-doc-page.2.0.0.css" rel="stylesheet"/></head>
+<script defer="" id="awsc-panorama-bundle" type="text/javascript" src="https://prod.pa.cdn.uis.awsstatic.com/panorama-nav-init.js" data-config="{'appEntity':'aws-documentation','region':'us-east-1','service':'connect'}"></script><meta id="panorama-serviceSubSection" value="Administrator Guide" /><meta id="panorama-serviceConsolePage" value="Mapping Shopify objects to the standard order in Connect Customer Customer Profiles" /></head><body class="awsdocs awsui"><div class="awsdocs-container"><p><a href="mapping-shopify-objects-standard-order.html.md">View a markdown version of this page</a></p><awsdocs-header></awsdocs-header><awsui-app-layout id="app-layout" class="awsui-util-no-gutters" ng-controller="ContentController as $ctrl" header-selector="awsdocs-header" navigation-hide="false" navigation-width="$ctrl.navWidth" navigation-open="$ctrl.navOpen" navigation-change="$ctrl.onNavChange($event)" tools-hide="$ctrl.hideTools" tools-width="$ctrl.toolsWidth" tools-open="$ctrl.toolsOpen" tools-change="$ctrl.onToolsChange($event)"><div id="guide-toc" dom-region="navigation"><awsdocs-toc></awsdocs-toc></div><div id="main-column" dom-region="content" tabindex="-1"><awsdocs-view class="awsdocs-view"><div id="awsdocs-content"><head><title>Mapping Shopify objects to the standard order in Connect Customer Customer Profiles - Amazon Connect Customer</title><meta name="pdf" content="/pdfs/connect/latest/adminguide/connect-ag.pdf#mapping-shopify-objects-standard-order.html" /><meta name="rss" content="doc-history.xml.rss" /><meta name="forums" content="https://repost.aws/tags/TAC0wz6wJtRbuJVD4X7tUmWA" /><meta name="feedback" content="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Amazon%20Connect&amp;topic_url=https://docs.aws.amazon.com/en_us/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" /><meta name="feedback-yes" content="feedbackyes.html?topic_url=https://docs.aws.amazon.com/en_us/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" /><meta name="feedback-no" content="feedbackno.html?topic_url=https://docs.aws.amazon.com/en_us/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html" /><link rel="alternate" type="text/markdown" href="mapping-shopify-objects-standard-order.html.md" title="Markdown version" /><script type="application/ld+json">
+{
+    "@context" : "https://schema.org",
+    "@type" : "BreadcrumbList",
+    "itemListElement" : [
+      {
+        "@type" : "ListItem",
+        "position" : 1,
+        "name" : "AWS",
+        "item" : "https://aws.amazon.com"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 2,
+        "name" : "Amazon Connect Customer",
+        "item" : "https://docs.aws.amazon.com/connect/index.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 3,
+        "name" : "Administrator Guide",
+        "item" : "https://docs.aws.amazon.com/connect/latest/adminguide"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 4,
+        "name" : "Use Connect Customer Customer Profiles",
+        "item" : "https://docs.aws.amazon.com/connect/latest/adminguide/customer-profiles.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 5,
+        "name" : "Object type mapping in Connect Customer Customer Profiles",
+        "item" : "https://docs.aws.amazon.com/connect/latest/adminguide/customer-profiles-object-type-mapping.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 6,
+        "name" : "Object type mapping definition details in Connect Customer Customer Profiles",
+        "item" : "https://docs.aws.amazon.com/connect/latest/adminguide/object-type-mapping-definition-details.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 7,
+        "name" : "Object type mapping for the standard order in Connect Customer Customer Profiles",
+        "item" : "https://docs.aws.amazon.com/connect/latest/adminguide/object-type-mapping-standard-order.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 8,
+        "name" : "Mapping Shopify objects to the standard order in Connect Customer Customer Profiles",
+        "item" : "https://docs.aws.amazon.com/connect/latest/adminguide/object-type-mapping-standard-order.html"
+      }
+    ]
+}
+</script></head><body><div id="main"><div style="display: none"><a href="/pdfs/connect/latest/adminguide/connect-ag.pdf#mapping-shopify-objects-standard-order.html" target="_blank" rel="noopener noreferrer" title="Open PDF"></a></div><div id="breadcrumbs" class="breadcrumb"><a href="/index.html">Documentation</a><a href="/connect/index.html">Amazon Connect Customer</a><a href="what-is-amazon-connect.html">Administrator Guide</a></div><div id="page-toc-src"><a href="#shopify-draftorder-object.html">Shopify-DraftOrder object</a><a href="#shopify-draftorder-object-standardorder.html">Mapping a Shopify-DraftOrder object</a><a href="#shopify-order-object.html">Shopify-Order
+                                object</a><a href="#mapping-shopify-order-object-standarorder.html">Mapping a Shopify-Order object</a></div><div id="main-content" class="awsui-util-container"><div id="main-col-body"><awsdocs-language-banner data-service="$ctrl.pageService"></awsdocs-language-banner><h1 class="topictitle" id="mapping-shopify-objects-standard-order.html">Mapping Shopify objects to the standard order in Connect Customer Customer Profiles</h1><div class="awsdocs-page-header-container"><awsdocs-page-header></awsdocs-page-header><awsdocs-filter-selector id="awsdocs-filter-selector"></awsdocs-filter-selector></div><p>This topic lists which fields in Shopify objects map to fields in the
+                        standard order object in Customer Profiles.</p>
+                        <h2 id="shopify-draftorder-object.html">Shopify-DraftOrder object</h2>
+                        <p>For a list of all the fields in a Shopify-DraftOrder object see <a href="https://shopify.dev/api/admin-rest/2021-10/resources/draftorder#resource_object" rel="noopener noreferrer" target="_blank"><span>The DraftOrder object</span><awsui-icon class="awsdocs-link-icon" name="external"></awsui-icon></a> in the Shopify documentation.</p>
+                     
+                        <h2 id="shopify-draftorder-object-standardorder.html">Mapping a Shopify-DraftOrder object to a standard order</h2>
+                        <p>A subset of the fields in the Shopify-DraftOrder object map to the
+                            standard order object in Customer Profiles.</p>
+                        <p>The following table lists which fields can be mapped from the
+                            Shopify-DraftOrder object to the standard order.</p>
+                        <p> The <code class="code">StatusCode</code> is <code class="code">ACTIVATED</code> if
+                                <code class="code">order_status_url</code> exists in the source. Otherwise, the
+                                <code class="code">StatusCode</code> is <code class="code">DRAFT</code>.</p>
+                        <div class="table-container"><div class="table-contents"><table id="w1594aac34c35c15c21c13b7b9"><thead>
+                                    <tr>
+                                        <th> Shopify-DraftOrder source field </th>
+                                        <th> Standard order target field </th>
+                                    </tr>
+                                </thead>
+                                    <tr>
+                                        <td tabindex="-1">id</td>
+                                        <td tabindex="-1">Attributes.ShopifyOrderId</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">customer.id</td>
+                                        <td tabindex="-1">Attributes.ShopifyCustomerId</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">note</td>
+                                        <td tabindex="-1">AdditionalInformation</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">email</td>
+                                        <td tabindex="-1">CustomerEmail</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">currency</td>
+                                        <td tabindex="-1">Currency</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">created_at</td>
+                                        <td tabindex="-1">CreatedDate</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">updated_at</td>
+                                        <td tabindex="-1">UpdatedDate</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">name</td>
+                                        <td tabindex="-1">Name</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">status</td>
+                                        <td tabindex="-1">Status</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">order_status_url</td>
+                                        <td tabindex="-1">StatusCode</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.address1</td>
+                                        <td tabindex="-1">BillingAddress.Address1</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.address2</td>
+                                        <td tabindex="-1">BillingAddress.Address2</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.city</td>
+                                        <td tabindex="-1">BillingAddress.City</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.zip</td>
+                                        <td tabindex="-1">BillingAddress.PostalCode</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.province</td>
+                                        <td tabindex="-1">BillingAddress.Province</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.country</td>
+                                        <td tabindex="-1">BillingAddress.Country</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.name</td>
+                                        <td tabindex="-1">BillingAddress.Name</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.address1</td>
+                                        <td tabindex="-1">ShippingAddress.Address1</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.address2</td>
+                                        <td tabindex="-1">ShippingAddress.Address2</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.city</td>
+                                        <td tabindex="-1">ShippingAddress.City</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.zip</td>
+                                        <td tabindex="-1">ShippingAddress.PostalCode</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.province</td>
+                                        <td tabindex="-1">ShippingAddress.Province</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.country</td>
+                                        <td tabindex="-1">ShippingAddress.Country</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.name</td>
+                                        <td tabindex="-1">ShippingAddress.Name</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">invoice_url</td>
+                                        <td tabindex="-1">StatusUrl</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">total_price</td>
+                                        <td tabindex="-1">TotalPrice</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">total_tax</td>
+                                        <td tabindex="-1">TotalTax</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">line_items[].title</td>
+                                        <td tabindex="-1">OrderItems[].Title</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">line_items[].price</td>
+                                        <td tabindex="-1">OrderItems[].Price</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">line_items[].quantity</td>
+                                        <td tabindex="-1">OrderItems[].Quantity</td>
+                                    </tr>
+                                </table></div></div>
+
+
+                         
+                            <h3 id="example-shopify-draftorder-object-standardorder.html">Example</h3>
+                            <p>The following example shows how to map a source field to a target
+                                field.</p>
+                            <pre class="programlisting"><div class="code-btn-container"><div class="btn-copy-code" title="Copy"><awsui-icon name="copy"></awsui-icon></div></div><!--DEBUG: cli (none)--><code class="nohighlight">"shopifyOrderId": <span>{</span>
+    "Source": "_source.detail.event.detail.payload.id",
+    "Target": "_order.Attributes.ShopifyOrderId"
+}</code></pre>
+
+
+                            <p>The Shopify-DraftOrder customer data from the Shopify object is
+                                associated with a Connect Customer standard order using the following
+                                index.</p>
+
+                            <div class="table-container"><div class="table-contents"><table id="w1594aac34c35c15c21c13b7c11b9"><thead>
+                                        <tr>
+                                            <th>Standard Index Name </th>
+                                            <th>Shopify-DraftOrder source field </th>
+                                        </tr>
+                                    </thead>
+                                        <tr>
+                                            <td tabindex="-1">_shopifyOrderId</td>
+                                            <td tabindex="-1">id</td>
+                                        </tr>
+                                    </table></div></div>
+
+
+
+                            <p>For example, you can use <code class="code">_shopifyOrderId</code> as an
+                                    <code class="code">ObjectFilter.KeyName</code> with the the <a href="https://docs.aws.amazon.com/customerprofiles/latest/APIReference/API_ListProfileObjects.html">ListProfileObjects</a> API to find a standard order. You
+                                can find the Shopify-DraftOrder objects associated with a specific
+                                profile by using the <a href="https://docs.aws.amazon.com/customerprofiles/latest/APIReference/API_ListProfileObjects.html">ListProfileObjects</a> API with the <code class="code">ProfileId</code>
+                                and <code class="code">ObjectTypeName</code> set to
+                                    <code class="code">Shopify-DraftOrder</code>.</p>
+                         
+                     
+                        <h2 id="shopify-order-object.html">Shopify-Order object</h2>
+                        <p>For a list of all the fields in a Shopify-Order object see <a href="https://shopify.dev/api/admin-rest/2021-10/resources/order#resource_object" rel="noopener noreferrer" target="_blank"><span>The Order object</span><awsui-icon class="awsdocs-link-icon" name="external"></awsui-icon></a> in the Shopify documentation.</p>
+                     
+                        <h2 id="mapping-shopify-order-object-standarorder.html">Mapping a Shopify-Order object to a standard order</h2>
+                        <p>A subset of the fields in the Shopify-Order object map to the standard
+                            order object in Customer Profiles.</p>
+                        <p>The following table lists which fields can be mapped from the
+                            Shopify-Order object to the standard order.</p>
+                        <p>The <code class="code">StatusCode</code> is <code class="code">ACTIVATED</code> if
+                                <code class="code">order_status_url</code> exists in the source. Otherwise, the
+                                <code class="code">StatusCode</code> is <code class="code">DRAFT</code>.</p>
+
+                        <div class="table-container"><div class="table-contents"><table id="w1594aac34c35c15c21c13c11b9"><thead>
+                                    <tr>
+                                        <th>Shopify-Order source field</th>
+                                        <th>Standard order target field</th>
+                                    </tr>
+                                </thead>
+                                    <tr>
+                                        <td tabindex="-1">id</td>
+                                        <td tabindex="-1">Attributes.ShopifyOrderId</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">customer.id</td>
+                                        <td tabindex="-1">Attributes.ShopifyCustomerId</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">cancelled_at</td>
+                                        <td tabindex="-1">CancelledDate</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">cancel_reason</td>
+                                        <td tabindex="-1">CancelReason</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">closed_at</td>
+                                        <td tabindex="-1">ClosedDate</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">created_at</td>
+                                        <td tabindex="-1">CreatedDate</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">currency</td>
+                                        <td tabindex="-1">Currency</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">email</td>
+                                        <td tabindex="-1">CustomerEmail</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">financial_status</td>
+                                        <td tabindex="-1">Status</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">order_status_url</td>
+                                        <td tabindex="-1">StatusCode</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">fulfillment_status</td>
+                                        <td tabindex="-1">FulfillmentStatus</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">gateway</td>
+                                        <td tabindex="-1">Gateway</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">name</td>
+                                        <td tabindex="-1">Name</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">note</td>
+                                        <td tabindex="-1">AdditionalInformation</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">order_status_url</td>
+                                        <td tabindex="-1">StatusUrl</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">phone</td>
+                                        <td tabindex="-1">CustomerPhone</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">processed_at</td>
+                                        <td tabindex="-1">ProcessedDate</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">total_discounts</td>
+                                        <td tabindex="-1">TotalDiscounts</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">total_line_items_price</td>
+                                        <td tabindex="-1">TotalItemsPrice</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">total_price</td>
+                                        <td tabindex="-1">TotalPrice</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">total_shipping_price_set.shop_money.amount</td>
+                                        <td tabindex="-1">TotalShippingPrice</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">total_tax</td>
+                                        <td tabindex="-1">TotalTax</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">total_tip_received</td>
+                                        <td tabindex="-1">TotalTipReceived</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">total_weight</td>
+                                        <td tabindex="-1">TotalWeight</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">updated_at</td>
+                                        <td tabindex="-1">UpdatedDate</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.address1</td>
+                                        <td tabindex="-1">BillingAddress.Address1</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.address2</td>
+                                        <td tabindex="-1">BillingAddress.Address2</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.city</td>
+                                        <td tabindex="-1">BillingAddress.City</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.zip</td>
+                                        <td tabindex="-1">BillingAddress.PostalCode</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.province</td>
+                                        <td tabindex="-1">BillingAddress.Province</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.country</td>
+                                        <td tabindex="-1">BillingAddress.Country</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">billing_address.name</td>
+                                        <td tabindex="-1">BillingAddress.Name</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">payment_details.credit_card_number</td>
+                                        <td tabindex="-1">CreditCardNumber</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">payment_details.credit_card_company</td>
+                                        <td tabindex="-1">CreditCardCompany</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.address1</td>
+                                        <td tabindex="-1">ShippingAddress.Address1</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.address2</td>
+                                        <td tabindex="-1">ShippingAddress.Address2</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.city</td>
+                                        <td tabindex="-1">ShippingAddress.City</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.zip</td>
+                                        <td tabindex="-1">ShippingAddress.PostalCode</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.province</td>
+                                        <td tabindex="-1">ShippingAddress.Province</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.country</td>
+                                        <td tabindex="-1">ShippingAddress.Country</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">shipping_address.name</td>
+                                        <td tabindex="-1">ShippingAddress.Name</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">line_items[].title</td>
+                                        <td tabindex="-1">OrderItems[].Title</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">line_items[].price</td>
+                                        <td tabindex="-1">OrderItems[].Price</td>
+                                    </tr>
+                                    <tr>
+                                        <td tabindex="-1">line_items[].quantity</td>
+                                        <td tabindex="-1">OrderItems[].Quantity</td>
+                                    </tr>
+                                </table></div></div>
+
+                         
+                            <h3 id="example-shopify-draftorder-object-standardorder.html">Example</h3>
+                            <p>The following example shows how to map a source field to a target
+                                field.</p>
+                            <pre class="programlisting"><div class="code-btn-container"><div class="btn-copy-code" title="Copy"><awsui-icon name="copy"></awsui-icon></div></div><!--DEBUG: cli (none)--><code class="nohighlight">"shopifyOrderId": <span>{</span>
+    "Source": "_source.detail.event.detail.payload.id",
+    "Target": "_order.Attributes.ShopifyOrderId"
+}</code></pre>
+
+                            <p>The Shopify-Order customer data from the Shopify object is
+                                associated with a Connect Customer standard order using the following
+                                index.</p>
+
+                            <div class="table-container"><div class="table-contents"><table id="w1594aac34c35c15c21c13c11c11b9"><thead>
+                                        <tr>
+                                            <th>Standard Index Name</th>
+                                            <th>Shopify-Order source field</th>
+                                        </tr>
+                                    </thead>
+                                        <tr>
+                                            <td tabindex="-1">_shopifyOrderId</td>
+                                            <td tabindex="-1">id</td>
+                                        </tr>
+                                    </table></div></div>
+
+                            <p>For example, you can use <code class="code">_shopifyOrderId</code> as an
+                                    <code class="code">ObjectFilter.KeyName</code> with the the <a href="https://docs.aws.amazon.com/customerprofiles/latest/APIReference/API_ListProfileObjects.html">ListProfileObjects</a> API to find a standard order. You
+                                can find the Shopify-Order objects associated with a specific
+                                profile by using the <a href="https://docs.aws.amazon.com/customerprofiles/latest/APIReference/API_ListProfileObjects.html">ListProfileObjects</a> API with the <code class="code">ProfileId</code>
+                                and <code class="code">ObjectTypeName</code> set to
+                                <code class="code">Shopify-Order</code>.</p>
+                         
+                    <awsdocs-copyright class="copyright-print"></awsdocs-copyright><awsdocs-thumb-feedback right-edge="{{$ctrl.thumbFeedbackRightEdge}}"></awsdocs-thumb-feedback></div><noscript><div><div><div><div id="js_error_message"><p><img src="https://d1ge0kk1l5kms0.cloudfront.net/images/G/01/webservices/console/warning.png" alt="Warning" /> <strong>Javascript is disabled or is unavailable in your browser.</strong></p><p>To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions.</p></div></div></div></div></noscript><div id="main-col-footer" class="awsui-util-font-size-0"><div id="doc-conventions"><a target="_top" href="/general/latest/gr/docconventions.html">Document Conventions</a></div><div class="prev-next"><div id="previous" class="prev-link" accesskey="p" href="./standard-order-definition.html">Standard order
+                            definition</div><div id="next" class="next-link" accesskey="n" href="./object-type-mapping-standard-communiction-record.html">Object type mapping for the standard communication record</div></div></div><awsdocs-page-utilities></awsdocs-page-utilities></div><div id="quick-feedback-yes" style="display: none;"><div class="title">Did this page help you? - Yes</div><div class="content"><p>Thanks for letting us know we're doing a good job!</p><p>If you've got a moment, please tell us what we did right so we can do more of it.</p><p><awsui-button id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback" click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Amazon Connect&amp;topic_url=https://docs.aws.amazon.com/en_us/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html"></awsui-button></p></div></div><div id="quick-feedback-no" style="display: none;"><div class="title">Did this page help you? - No</div><div class="content"><p>Thanks for letting us know this page needs work. We're sorry we let you down.</p><p>If you've got a moment, please tell us how we can make the documentation better.</p><p><awsui-button id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback" click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Amazon Connect&amp;topic_url=https://docs.aws.amazon.com/en_us/connect/latest/adminguide/mapping-shopify-objects-standard-order.html.html"></awsui-button></p></div></div></div></body></div></awsdocs-view><div class="page-loading-indicator" id="page-loading-indicator"><awsui-spinner size="large"></awsui-spinner></div></div><div id="tools-panel" dom-region="tools"><awsdocs-tools-panel id="awsdocs-tools-panel"></awsdocs-tools-panel></div></awsui-app-layout><awsdocs-cookie-banner class="doc-cookie-banner"></awsdocs-cookie-banner></div></body></html>

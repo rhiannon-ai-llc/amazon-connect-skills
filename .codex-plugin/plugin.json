@@ -1,0 +1,25 @@
+{
+  "name": "amazon-connect-complete",
+  "version": "1.0.0",
+  "description": "A source-backed Amazon Connect engineering field guide with complete Developer and Administrator Guide snapshots, 35 focused skills, and runnable implementation patterns from the official SDK repositories.",
+  "author": {
+    "name": "Amazon Connect Complete contributors"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Amazon Connect Complete",
+    "shortDescription": "Build and operate Amazon Connect end to end.",
+    "longDescription": "Design, automate, extend, test, secure, and troubleshoot Amazon Connect using an exhaustive local documentation corpus and implementation patterns from the official browser, workspace, chat, task, media, profiles, streaming, and AI-agent repositories.",
+    "developerName": "Amazon Connect Complete contributors",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Design an Amazon Connect solution and identify every required resource.",
+      "Implement this Amazon Connect workflow with production-ready sample code.",
+      "Diagnose this Amazon Connect failure using the bundled source corpus."
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Cases"
+  short_description: "Configure and automate Amazon Connect Cases"
+  default_prompt: "Use $amazon-connect-cases to design a safe Amazon Connect Cases change with exact API payloads, security boundaries, and runtime verification."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Workspace SDK"
+  short_description: "Build typed Agent Workspace applications"
+  default_prompt: "Use $amazon-connect-workspace-sdk to implement a provider-safe Agent Workspace app with complete lifecycle cleanup."

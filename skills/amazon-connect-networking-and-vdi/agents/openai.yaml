@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Networking and Vdi"
+  short_description: "Validate WebRTC, network, domain, and VDI paths"
+  default_prompt: "Use $amazon-connect-networking-and-vdi to diagnose this Connect connectivity or media-path problem layer by layer."

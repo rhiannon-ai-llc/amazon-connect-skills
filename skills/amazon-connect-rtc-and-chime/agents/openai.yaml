@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect RTC and Chime"
+  short_description: "Build and diagnose Connect browser voice media"
+  default_prompt: "Use $amazon-connect-rtc-and-chime to implement a leak-free Connect web call with robust devices, telemetry, and teardown."

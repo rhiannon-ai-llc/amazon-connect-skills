@@ -1,0 +1,19 @@
+{
+  "validated_at": "2026-08-27T04:13:34.240396+00:00",
+  "manifest": "manifest.json",
+  "expected_pages": 1150,
+  "navigation_entries": 1150,
+  "page_records": 1150,
+  "standalone_page_files_verified": 1150,
+  "combined_page_bodies_verified_byte_for_byte": 1150,
+  "raw_markdown_bytes_verified": 7496027,
+  "combined_bytes_verified": 7967114,
+  "combined_sha256_verified": "0f238df6fbbc6b6b305703102ee2317eb646ea1b082567bb16e4a93c17e0c3a4",
+  "anomaly_evidence_files_verified": 1,
+  "recorded_redirects": 1,
+  "recorded_locale_fallbacks": 1,
+  "recorded_duplicate_groups": 2,
+  "html_derived_markdown_pages": 0,
+  "errors": [],
+  "valid": true
+}

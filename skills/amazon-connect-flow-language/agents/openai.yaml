@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Flow Language"
+  short_description: "Author and validate Amazon Connect flow JSON"
+  default_prompt: "Use $amazon-connect-flow-language to author and validate a production-ready Amazon Connect flow JSON graph."

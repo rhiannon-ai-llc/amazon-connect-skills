@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Flows and Lex"
+  short_description: "Build channel-aware flows, Lambda, and Lex logic"
+  default_prompt: "Use $amazon-connect-flows-and-lex to design this Connect flow with typed attributes, failure branches, and tests."

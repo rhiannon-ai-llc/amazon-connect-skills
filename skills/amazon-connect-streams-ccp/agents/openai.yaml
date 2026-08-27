@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Streams and CCP"
+  short_description: "Embed and troubleshoot custom Connect CCPs"
+  default_prompt: "Use $amazon-connect-streams-ccp to build a lifecycle-safe custom CCP with channel-aware contact handling."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Architecture Setup"
+  short_description: "Design resilient Connect platforms and migrations"
+  default_prompt: "Use $amazon-connect-architecture-setup to design a production-ready Amazon Connect architecture for this workload."

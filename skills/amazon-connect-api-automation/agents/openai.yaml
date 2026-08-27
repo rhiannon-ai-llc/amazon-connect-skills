@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect API Automation"
+  short_description: "Automate Connect resources safely via AWS APIs"
+  default_prompt: "Use $amazon-connect-api-automation to build a throttling-safe, resumable Amazon Connect resource reconciliation script."

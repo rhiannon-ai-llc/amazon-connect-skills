@@ -1,0 +1,38 @@
+
+
+# Connect Customer actions by resource
+<a name="actions-by-resource"></a>
+
+The following section lists the Connect Customer API actions by resource.
++ [Agent status actions](agent-status-api.md)
++ [Analytics data lake actions](analyticsdataset-api.md)
++ [Chat actions](chat-api.md)
++ [Contacts actions](contacts-api.md)
++ [Data table actions](data-tables-api.md)
++ [Email actions](email-api.md)
++ [Evaluation actions](evaluation-api.md)
++ [Files actions](files-api.md)
++ [Flows / Flow module actions](flows-api.md)
++ [Hierarchy group actions](hierarchy-groups-api.md)
++ [Hours of operation actions](hours-of-operation-api.md)
++ [Instance actions](instances-api.md)
++ [Integration association actions](integration-association-api.md)
++ [Metrics actions](metrics-api.md)
++ [Notifications actions](notifications-api.md)
++ [Phone number actions](phone-numbers-api.md)
++ [Predefined attributes actions](predefined-attributes-api.md)
++ [Prompt actions](prompts-api.md)
++ [Queue actions](queues-api.md)
++ [Quick connect actions](quick-connects-api.md)
++ [Routing profile actions](routing-profiles-api.md)
++ [Rules actions](rules-api.md)
++ [Security profile actions](security-profiles-api.md)
++ [Tag actions](tags-api.md)
++ [Task actions](tasks-api.md)
++ [Traffic distribution group actions](trafficdistributiongroups-api.md)
++ [Use cases actions](use-cases-api.md)
++ [User management actions](users-api.md)
++ [View actions](view-api.md)
++ [Vocabulary actions](vocabularies-api.md)
++ [Voice actions](voice-api.md)
++ [Workspace actions](workspaces-api.md)

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Instance and Channels"
+  short_description: "Design instances and enable core channels safely"
+  default_prompt: "Use $amazon-connect-instance-and-channels to design this Connect instance or channel change with immutable choices and validation made explicit."

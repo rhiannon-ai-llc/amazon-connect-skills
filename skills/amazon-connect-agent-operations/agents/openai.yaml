@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Connect Agent Operations"
+  short_description: "Train agents and diagnose CCP operations"
+  default_prompt: "Use $amazon-connect-agent-operations to create an agent playbook or diagnose this CCP issue from the contact lifecycle and evidence."
